@@ -41,7 +41,7 @@ class MethodHW8 {
         System.out.println();
     }
     public static String insertFrom(String s, String ins , int index){
-        String newString = "";
+        String newString = new String(s);
         for (int i = 0; i <s.length(); i++) {
             newString += s.charAt(i) ;
             if (i == index){

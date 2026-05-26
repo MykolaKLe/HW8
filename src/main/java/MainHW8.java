@@ -7,9 +7,11 @@ public class MainHW8 {
         String s = "Hello world";
         String ins = "my ";
         int index = 5;
-
-        String strOutput = MethodHW8.insertFrom(s, ins, index);
-        System.out.println(strOutput);
+        System.out.println("Originale" + s);
+        System.out.println("Originale" + ins);
+        System.out.println("Originale" + index);
+        String strOurput = MethodHW8.insertFrom(s,ins,index);
+        System.out.println(strOurput);
 
 
 
